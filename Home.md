@@ -46,10 +46,9 @@ It is not an exercise in superior GUI artwork. The VID Extension Kit goes for a 
 
 Vid extension Kit documentation is split into the following sections:
 
-*User documentation
-*Developer Documentation
-*Source Insight
-*Note Section from Giuseppe Chillemi
+* User documentation
+* Developer Documentation
+* Source Insight
+* Note Section from Giuseppe Chillemi
 
-
-
+Personal Notes
