@@ -27,6 +27,7 @@
 - [text-list.r](#text-listr)
 
 #### actors.r
+[Actors.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/tests/lists/actors.r)
 
 ```Rebol
 REBOL [
