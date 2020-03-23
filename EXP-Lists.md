@@ -46,7 +46,7 @@ view make-window [
 
 caret-list.r
 
-```Red
+```Rebol
 REBOL [
 	Title: "Caret List Test"
 	Short: "Caret List Test"
@@ -85,7 +85,7 @@ view make-window [
 ]
 ```
 
-```
+```Rebol
 REBOL [
 	Title: "Column Mode Test"
 	Short: "Column Mode Test"
@@ -123,7 +123,7 @@ view make-window [
 ]
 ```
 
-
+```Rebol
 REBOL [
 	Title: "Alternative Column Order Test"
 	Short: "Alternative Column Order Test"
@@ -159,8 +159,9 @@ view make-window [
 	bar
 	l-data: data-list data list-data setup [input [a b c d] output [d c b a]]
 ]
+```
 
-
+```Rebol
 REBOL [
 	Title: "Alternative Column Order Test 2"
 	Short: "Alternative Column Order Test 2"
@@ -202,9 +203,9 @@ view make-window [
 		data list-data
 	]
 ]
+```
 
-
-
+```Rebol
 REBOL [
 	Title: "Data Handling Test"
 	Short: "Data Handling Test"
@@ -242,7 +243,9 @@ default-object: make object! [
 ]
 
 list-data: []
+```
 
+```Rebol
 view make-window [
 	h3 "Data Handling Test"
 	bar
@@ -282,7 +285,9 @@ view make-window [
 		]
 	]
 ]
+```
 
+```Rebol
 REBOL [
 	Title: "Data Handling Test"
 	Short: "Data Handling Test"
@@ -333,6 +338,7 @@ loop 10 [
 			time: random now/precise
 		]
 ]
+```
 
 view make-window [
 	h3 "Copy and Move Data Between Lists"
@@ -363,9 +369,10 @@ view make-window [
 		]
 	]
 ]
+```
 
-
-
+-----------------------------------
+```Rebol
 	Author: ["Henrik Mikael Kristensen"]
 	Copyright: "2011 - HMK Design"
 	Filename: %filtering.r
@@ -408,8 +415,9 @@ view make-window [
 	]
 	l-data: data-list data list-data setup [input [a b c d] select-mode 'persistent]
 ]
+```
 
-
+```Rebol
 REBOL [
 	Title: "Follow Size Test"
 	Short: "Follow Size Test"
@@ -456,8 +464,9 @@ view make-window [
 	button "Follow Row 15" [l-data/follow l-data 15 show l-data]
 	do [set-face s-follow 'page]
 ]
+```
 
-
+```Rebol
 REBOL [
 	Title: "Hidden Column Test"
 	Short: "Hidden Column Test"
@@ -493,7 +502,9 @@ view make-window [
 	bar
 	l-data: data-list data list-data setup [input [a b c d] output [a c d]]
 ]
+```
 
+```Rebol
 REBOL [
 	Title: "LIST Test"
 	Short: "LIST Test"
@@ -533,7 +544,9 @@ view make-window [
 		sub-face: [across space 0 list-text-cell 150 pad 1x0 list-text-cell 150 list-text-cell 150 spring [bottom]]
 	]
 ]
+```
 
+```Rebol
 REBOL [
 	Title: "One Column Test"
 	Short: "One Column Test"
@@ -568,7 +581,9 @@ view make-window [
 	bar
 	l-data: data-list data list-data setup [input [items]]
 ]
+```
 
+```Rebol
 REBOL [
 	Title: "Parameter List Test"
 	Short: "Parameter List Test"
@@ -604,9 +619,9 @@ view make-window [
 	across
 	l-data: parameter-list data list-data
 ]
+```
 
-
-
+```Rebol
 REBOL [
 	Title: "Rendering Test"
 	Short: "Rendering Test"
@@ -650,8 +665,9 @@ view make-window [
 		]
 	]
 ]
+```
 
-
+```Rebol
 REBOL [
 	Title: "Rendering Test"
 	Short: "Rendering Test"
@@ -711,9 +727,9 @@ view make-window [
 		]
 	]
 ]
+```
 
-
-
+```Rebol
 REBOL [
 	Title: "Selection Test"
 	Short: "Selection Test"
@@ -785,8 +801,9 @@ view make-window [
 		do [set-face rs l-data/select-mode set-i-status]
 	]
 ]
+```
 
-
+```Rebol
 REBOL [
 	Title: "SET-FACE and GET-FACE Test"
 	Short: "SET-FACE and GET-FACE Test"
@@ -828,8 +845,9 @@ view make-window [
 	bottom-button "Numbers" [set-face l-data list2]
 	bottom-button "GET-FACE" [probe get-face l-data]
 ]
+```
 
-
+```Rebol
 REBOL [
 	Title: "SETUP-FACE Test"
 	Short: "SETUP-FACE Test"
@@ -887,7 +905,9 @@ view make-window [
 		]
 	]
 ]
+```
 
+```Rebol
 REBOL [
 	Title: "Default Sorting Test"
 	Short: "Default Sorting Test"
@@ -954,8 +974,10 @@ view make-window [
 		]
 	]
 ]
+```
 
 
+```Rebol
 REBOL [
 	Title: "Sorting Test"
 	Short: "Sorting Test"
@@ -991,7 +1013,9 @@ view make-window [
 	bar
 	l-data: data-list data list-data
 ]
+```
 
+```Rebol
 REBOL [
 	Title: "List Specs Dialect Test"
 	Short: "List Specs Dialect Test"
@@ -1033,7 +1057,9 @@ view make-window [
 		adjust [left right]
 	]
 ]
+```
 
+```Rebol
 REBOL [
 	Title: "List Specs Dialect Test"
 	Short: "List Specs Dialect Test"
@@ -1068,9 +1094,9 @@ view make-window [
 	bar
 	l-data: data-list 624x400 setup [input in-obj]
 ]
+```
 
-
-
+```Rebol
 REBOL [
 	Title: "Specs Object Test"
 	Short: "Specs Object Test"
@@ -1127,7 +1153,9 @@ view make-window [
 	bar
 	l-data: data-list 424x400 setup obj data list-data on-click [probe get-face face]
 ]
+```
 
+```Rebol
 REBOL [
 	Title: "SUB-FACE Test"
 	Short: "SUB-FACE Test"
@@ -1171,8 +1199,9 @@ view make-window [
 		]
 	]
 ]
+```
 
-
+```Rebol
 REBOL [
 	Title: "SUB-FACE Test"
 	Short: "SUB-FACE Test"
@@ -1237,7 +1266,9 @@ view make-window [
 		]
 	]
 ]
+```
 
+```Rebol
 REBOL [
 	Title: "Text List Test"
 	Short: "Text List Test"
@@ -1273,4 +1304,5 @@ view make-window [
 	bar
 	l-data: text-list data list-data [probe get-face face]
 ]
+```
 
