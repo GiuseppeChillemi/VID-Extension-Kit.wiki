@@ -1,3 +1,6 @@
+
+# Preface
+
 Welcome to the VID-Extension-Kit wiki!
 
 You may ask why certain things are designed in a certain way in the VID Extension Kit. This document attempts to address that.
