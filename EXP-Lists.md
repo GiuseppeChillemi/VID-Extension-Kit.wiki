@@ -243,9 +243,7 @@ default-object: make object! [
 ]
 
 list-data: []
-```
 
-```Rebol
 view make-window [
 	h3 "Data Handling Test"
 	bar
@@ -338,7 +336,6 @@ loop 10 [
 			time: random now/precise
 		]
 ]
-```
 
 view make-window [
 	h3 "Copy and Move Data Between Lists"
@@ -371,7 +368,8 @@ view make-window [
 ]
 ```
 
------------------------------------
+**-----------------------------------**
+
 ```Rebol
 	Author: ["Henrik Mikael Kristensen"]
 	Copyright: "2011 - HMK Design"
