@@ -1,6 +1,6 @@
 %actors.r
 
-```
+```Rebol
 REBOL [
 	Title: "Actors Test"
 	Short: "Actors Test"
@@ -46,7 +46,7 @@ view make-window [
 
 caret-list.r
 
-```
+```Red
 REBOL [
 	Title: "Caret List Test"
 	Short: "Caret List Test"
