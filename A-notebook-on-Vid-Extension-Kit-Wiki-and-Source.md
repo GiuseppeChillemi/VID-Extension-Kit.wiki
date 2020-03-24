@@ -8,6 +8,7 @@ Todo:
 - [x] Extract all styles
 - [x] Extract Dialogs (Ongoing) (Done)
 - [x] Analyze the on-init-window and make a graph of the dependencies
+- [x] Find a way to extract actors from source and find a way to link them to wiki page, so to keep track to what I have documented
 
 
 **## Dialogs:**
