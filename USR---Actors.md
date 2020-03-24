@@ -41,13 +41,13 @@ To insert a new actor function for a face, you use the INSERT-ACTOR-FUNC functio
 
 The function can support up to 4 arguments. You don't have to use them all, but the arguments will be served in the following order:
 
-:face - The face for which the actor is called.
+`:face` - The face for which the actor is called.
 
-:value - The value passed to the function via GET-FACE.
+`:value` - The value passed to the function via GET-FACE.
 
-:event - The event object that was present, when ACT-FACE was called. Sometimes, there can be no event object, if ACT-FACE is run outside a FEEL object, so the value will then be NONE.
+`:event` - The event object that was present, when ACT-FACE was called. Sometimes, there can be no event object, if ACT-FACE is run outside a FEEL object, so the value will then be NONE.
 
-:actor - The name of the actor that is called by ACT-FACE.
+`:actor` - The name of the actor that is called by ACT-FACE.
 
 When attempting to insert the same function multiple times, INSERT-ACTOR-FUNC first investigates, if the function already exists in the block. If it does, the insertion is skipped.
 
@@ -77,171 +77,170 @@ Actors can be debugged, as in you can see which actors are called in the console
 
 #### Reference
 
----Mouse Input
+#### Mouse Input
 
-+++ON-CLICK
+##### ON-CLICK
 
 This is run when left clicking on a button, a field or other item.
 
-+++ON-ALT-CLICK
+##### ON-ALT-CLICK
 
 This is run when right clicking on a button, a field
 
-+++ON-DOUBLE-CLICK
+##### ON-DOUBLE-CLICK
 
 This is run when double clicking a button or a list item.
 
 #### Accessor
 
-+++ON-SETUP
+##### ON-SETUP
 
 This actor is called during SETUP-FACE.
 
-+++ON-SET
+##### ON-SET
 
 This is run on SET-FACE.
 
-+++ON-CLEAR
+##### ON-CLEAR
 
 This is run on CLEAR-FACE.
 
-+++ON-RESET
+##### ON-RESET
 
 This is run on RESET-FACE.
 
-+++ON-SCROLL
+##### ON-SCROLL
 
 This actor is called, whenever a face needs to be scrolled using SCROLL-FACE.
 
-+++ON-SEARCH
+##### ON-SEARCH
 
 This is run on SEARCH-FACE.
 
-+++ON-QUERY
+##### ON-QUERY
 
 This is run on QUERY-FACE.
 
-+++ON-EDIT
+##### ON-EDIT
 
 This is run on EDIT-FACE.
 
-+++ON-SELECT
+##### ON-SELECT
 
 This is run on SELECT-FACE, when a range is specified.
 
-+++ON-UNSELECT
+##### ON-UNSELECT
 
 This is run on SELECT-FACE, when the specified range is NONE.
 
-+++ON-ENABLE
+##### ON-ENABLE
 
 This is run on ENABLE-FACE.
 
-+++ON-DISABLE
+##### ON-DISABLE
 
 This is run on DISABLE-FACE.
 
-+++ON-FREEZE
+##### ON-FREEZE
 
 This is run on FREEZE-FACE.
 
-+++ON-THAW
+##### ON-THAW
 
 This is run on THAW-FACE.
 
-+++ON-REFRESH
+##### ON-REFRESH
 
 This is run on REFRESH-FACE, whenever the data source of the face has changed.
 
 #### Keyboard
 
-+++ON-KEY
+##### ON-KEY
 
 This actor is called whenever you press a key, when the face is focused.
 
-+++ON-TAB
+##### ON-TAB
 
 This actor is called whenever you press the TAB key, when the face is focused.
 
-+++ON-RETURN
+##### ON-RETURN
 
 This actor is called whenever you press the RETURN key, when the face is focused.
 
-+++ON-ESCAPE
+##### ON-ESCAPE
 
 This actor is called whenever you press the ESCAPE key, when the face is focused.
 
-####Focusing
+#### Focusing
 
-+++ON-FOCUS
+##### ON-FOCUS
 
 This actor is called whenever a face goes into focus, i.e. gets the focus ring.
 
-+++ON-UNFOCUS
+##### ON-UNFOCUS
 
 This actor is called whenever a face loses its focus, i.e. has the focus ring removed, such as when pressing the TAB key.
 
 #### Resizing
 
-+++ON-RESIZE
+##### ON-RESIZE
 
 This actor is called, whenever the window resizes.
 
-+++ON-ALIGN
+##### ON-ALIGN
 
 This actor is called, whenever the window is aligned, which usually only is directly after layout.
 
 #### Validation
 
-+++ON-VALIDATE
+##### ON-VALIDATE
 
 This is run on validation.
 
-+++ON-INIT-VALIDATE
+##### ON-INIT-VALIDATE
 
 This is run on initial validation.
 
 #### Window Handling
 
-+++ON-INIT-WINDOW
+##### ON-INIT-WINDOW
 
 When the window is initialized.
 
-+++ON-ACTIVATE
+##### ON-ACTIVATE
 
 This is run, when the window is activated.
 
-+++ON-DEACTIVATE
+##### ON-DEACTIVATE
 
 When the window is deactivated.
 
-+++ON-MAXIMIZE
+##### ON-MAXIMIZE
 
 When the window is maximized.
 
-+++ON-MINIMIZE
+##### ON-MINIMIZE
 
 When the window is minimized.
 
-+++ON-RESTORE
+##### ON-RESTORE
 
 When the window is restored from minimization.
 
-+++ON-TEXT
+##### ON-TEXT
 
 When the title of the window changes.
 
-+++ON-OFFSET
+##### ON-OFFSET
 
 When the window moves.
 
 #### Other Events
 
-+++ON-TIME
+##### ON-TIME
 
 This actor is called when a FACE/RATE event has occurred.
 
-+++ON-HIGHLIGHT
+##### ON-HIGHLIGHT
 
 When a data element (table row, text part, etc.) in the face is highlighted.
-
