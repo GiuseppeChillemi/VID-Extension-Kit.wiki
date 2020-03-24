@@ -1,12 +1,13 @@
 Todo:
 
 
-* Extract Basic set-get-reset functions and variants
-* Describe how are they are extended and the contexts found in the source
-* Extract and descrive View, unview, make-windows, etc.
-* Comment code
-* Extract all styles
-* Extract Dialogs (Ongoing) (Done)
+- [x] Extract Basic set-get-reset functions and variants
+- [x] Describe how are they are extended and the contexts found in the source
+- [x] Extract and descrive View, unview, make-windows, etc.
+- [x] Comment code
+- [x] Extract all styles
+- [x] Extract Dialogs (Ongoing) (Done)
+- [x] Analyze the on-init-window and make a graph of the dependencies
 
 
 **## Dialogs:**
