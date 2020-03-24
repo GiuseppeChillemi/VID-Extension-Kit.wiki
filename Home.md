@@ -1,7 +1,10 @@
 
 # Preface
 
-Welcome to the VID-Extension-Kit wiki!
+VID-Extension-Kit is the creation of Henrik Mikael Kristensen to extend and improve VID, the _Video Interface Dialect_ at the core of [Rebol2](http://www.rebol.com/) programming language
+
+
+
 
 You may ask why certain things are designed in a certain way in the VID Extension Kit. This document attempts to address that.
 
