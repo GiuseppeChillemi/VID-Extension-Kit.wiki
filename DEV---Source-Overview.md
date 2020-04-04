@@ -18,6 +18,11 @@ The VID Extension Kit consists of multiple source files that can be combined int
 
 The output file, vid-ext-kit.r is put in the same directory as the source files.
 
+TBD:
+...
+Building and including works..
+...
+
 ===Including
 
 If you simply want to include the sources as-is in the current work project, use <tt>include.r</tt>:
