@@ -1,4 +1,8 @@
 ## VID Extension Kit - Actors
+Actors are defined here
+[https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/vid.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/vid.r)
+
+[Line/Object](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L203)
 
 ### Introduction
 
@@ -244,3 +248,23 @@ This actor is called when a `FACE/RATE` event has occurred.
 ##### ON-HIGHLIGHT
 
 When a data element (table row, text part, etc.) in the face is highlighted.
+
+##### UNDOCUMENTED: TBD:
+
+on-drag
+
+on-resize-window
+
+on-move-window 
+
+on-close-window
+
+on-change
+
+on-redraw
+
+
+Actors are defined here
+[https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/vid.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/vid.r)
+
+[Line/Object](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L203)
