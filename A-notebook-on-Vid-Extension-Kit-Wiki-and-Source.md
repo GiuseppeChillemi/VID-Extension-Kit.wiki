@@ -32,7 +32,7 @@
 * which are all the extended parts ?
 * How is the on-* attached to each face ?
 * How is the function added and extectued ?
-* Why Henrick uses `SET 'funcioname` and `name: func [] format ?`
+* Why Henrick uses `SET 'functioname` and `name: func [] format ?`
 * How functions are propagated ? Which is the root one ?
 * How pane and parents works ? And display ?
 * How is the original VID tree compared to the new one ?
@@ -55,24 +55,22 @@
 * All VID Original Objects
   
 
-  VID-FACE (cloned from FACE) https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L117 (Don't know if it is the original or extended, it is marked as ROOT)
-  VID-FACE/DOC (not cloned) https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L186
-  VID-FACE/ACTOR (not coloned) https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L203
+  [VID-FACE (cloned from FACE)](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L117) (Don't know if it is the original or extended, it is marked as ROOT)
 
-  Facet-words: (Block!) https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L350 (note, order is important)
+  [VID-FACE/DOC (not cloned)](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L186)
 
-  vid-face/multi (multifacet handlers)
-  https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L286
+  [VID-FACE/ACTOR (not coloned)](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L203)
 
-  svvf: system/view/vid/vid-feel (vid-feeelings) https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/feel.r#L19
+  [Facet-words: (Block!)](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L350) (note, order is important)
 
+  [vid-face/multi (multifacet handlers)](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L286)
+
+  [svvf: system/view/vid/vid-feel (vid-feeelings)](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/feel.r#L19)
 
 * All VID Extended Objects
-* The view tree
-  system/view/vid https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L79
 
-  Elements:
-[verbose warn resizing? word-limits image-stock vid-feel icon-image radio.bmp radio-on.bmp text-body vid-face state-flags vid-words vid-styles track error warning facet-words fw-with fw-feel spot expand-specs grow-facets do-facets next-tab vid-origin vid-space choice-face set-edge set-actor]
+* The view tree
+  [system/view/vid](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L79)
 
 * All functions per area
   * all face management
@@ -98,6 +96,243 @@ Todo:
 https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L702
 * Layout function
 https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/source/vid.r#L646
+
+---------
+## Elements of: [vid.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/vid.r)
+
+ (Extracted from ultra EDIT. Extract them via parser or while running if possible)
+
+**Objects**
+* text-body
+* set-font
+* set-para
+* set-edge
+* set-valid
+* set-tool-tip-face
+* get-style
+* set-style
+* make-face
+* stylize
+* layout
+
+**Functions**
+* find-key-face
+* do-face
+* do-face-alt
+* track
+* error
+* warning
+* expand-specs
+* grow-facets
+* do-facets
+* next-tab
+* set-edge
+* set-actor
+------------
+
+## Elements of: [face-tree.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/face-tree.r)
+
+ (Extracted from ultra EDIT. Extract them via parser or while running if possible)
+
+**Objects**
+* ctx-validate
+* validate-init-face
+* validate-face
+* init-enablers
+
+**Functions**
+* set-parent-faces
+* click-face
+* root-face
+* find-face
+* next-pane-face
+* next-face
+* get-tip-face
+* back-face
+* traverse-face
+* ascend-face
+* over-face
+* within-face?
+* find-relative-face
+* find-style
+* iterated-face?
+* compound-face?
+* visible-face?
+* iterated-pane
+* get-pane
+* focus-default-input
+* focus-first-input
+* focus-first-false
+* flag-face
+* flag-face?
+* find-flag
+* save-flags
+* restore-flags
+* save-face
+* validate?
+* show-indicator
+* validate-init-face-func
+* validate-face-func
+* save-feel
+* restore-feel
+* save-font
+* restore-font
+* set-face-path
+* get-face-path
+* freeze-face
+* thaw-face
+* get-default-face
+* set-default-face
+* dirty-face?
+* dirty-face
+* clean-face
+* adjust-face-scrollers
+* edge-size
+* face-size
+* face-span
+
+-------------
+
+## elements of: [feel.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/feel.r)
+
+ (Extracted from ultra EDIT. Extract them via parser or while running if possible)
+
+**Objects**
+* enable-face
+* ctx-access
+
+   * **Sub-objects**
+     * data
+     * Methods
+     * set-face*
+     * get-face*
+     * reset-face*
+
+**Functions**
+* setup-face
+* set-face
+* get-face
+* clear-face
+* reset-face
+* search-face
+* edit-face
+* query-face
+* select-face
+* unselect-face
+* get-select-face
+* attach-face
+* scroll-face
+* resize-face
+* move-face
+* refresh-face
+* enable-face
+* disable-face
+* insert-actor-func
+* remove-actor-func
+* pass-actor
+* act-face
+
+-------------
+
+## elements of: [extras.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/extras.r)
+
+
+
+ (Extracted from ultra EDIT. Extract them via parser or while running if possible)
+
+**Functions**
+* format
+* face-size-text
+* face-size-from-text
+* set-image
+* hinge
+
+-------------
+
+## elements of: [windows.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/window.r)
+
+ (Extracted from ultra EDIT. Extract them via parser or while running if possible)
+
+**Objects**
+* compressed-events
+* show-popup
+**Functions**
+* make-window
+* vid-window?
+* window-open?
+* do-window
+* activate-window
+* maximize-window
+* display-window
+* get-parent
+* make-pane
+* set-pane
+* clear-pane
+* popup?
+* key-sense
+* detect-func
+* init-window
+* view
+* unview
+* hide-popup
+* inform
+
+-------------
+
+## elements of: [main.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/main.r)
+
+ (Extracted from ultra EDIT. Extract them via parser or while running if possible)
+
+**Static Includes**
+* %vid.r
+* %ctx/ctx-vid-debug.r
+* %feel.r
+* %ctx/ctx-text.r
+* %face-tree.r
+* %image-stock.r
+* %ctx/ctx-content.r
+* %ctx/ctx-list.r
+* %ctx/ctx-scroll.r
+* %ctx/ctx-focus-ring.r
+* %ctx/ctx-tool-tip.r
+* %ctx/ctx-key-nav.r
+* %ctx/ctx-resize.r
+* %window.r
+* %ctx/ctx-dialog.r
+* %extras.r
+* %styles/face
+* %styles/image
+* %styles/sensor
+* %styles/text
+* %styles/box
+* %styles/button
+* %styles/toggle
+* %styles/scroller
+* %styles/panel
+* %styles/dialog-buttons
+* %styles/field
+* %styles/label
+* %styles/construct
+* %styles/selector
+* %styles/icon
+* %styles/balance
+* %styles/date
+* %styles/indicator
+* %styles/pop-face
+* %styles/form
+* %styles/list
+* %styles/search
+* %styles/super-styles
+* %styles/windows
+* %styles/styles
+
+###### Elements of: system/view/vid
+
+(Extracted vie probe)
+
+[verbose warn resizing? word-limits image-stock vid-feel icon-image radio.bmp radio-on.bmp text-body vid-face state-flags vid-words vid-styles track error warning facet-words fw-with fw-feel spot expand-specs grow-facets do-facets next-tab vid-origin vid-space choice-face set-edge set-actor]
+
+------------
 
 
 **## Dialogs:**
