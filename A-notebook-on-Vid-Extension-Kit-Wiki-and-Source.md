@@ -332,7 +332,120 @@ https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36
 
 [verbose warn resizing? word-limits image-stock vid-feel icon-image radio.bmp radio-on.bmp text-body vid-face state-flags vid-words vid-styles track error warning facet-words fw-with fw-feel spot expand-specs grow-facets do-facets next-tab vid-origin vid-space choice-face set-edge set-actor]
 
+
+-------------
+
+
+# Contexts in: 
+### https://github.com/GiuseppeChillemi/VID-Extension-Kit/tree/master/source/ctx
+
+-------------
+
+## elements of: [ctx-colors.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-colors.r)
+
+
+-------------
+## elements of: [ctx-content.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-content.r)
+
+
+-------------
+## elements of: [ctx-dialog.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-dialog.r)
+
+
+-------------
+## elements of: [ctx-draw.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-draw.r)
+
+
+-------------
+## elements of: [ctx-focus-ring.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-focus-ring.r)
+
+
+-------------
+## elements of: [ctx-key-nav.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-key-nav.r)
+
+
+-------------
+## elements of: [ctx-menu-face.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-menu-face.r)
+
+
+-------------
+## elements of: [ctx-list.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-list.r)
+
+
+-------------
+## elements of: [ctx-resize.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-resize.r)
+
+
+-------------
+## elements of: [ctx-sheet.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-sheet.r)
+
+
+-------------
+## elements of: [ctx-skin.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-skin.r)
+
+
+-------------
+## elements of: [ctx-surface.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-surface.r)
+
+
+-------------
+## elements of: [ctx-text.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-text.r)
+
+
+-------------
+## elements of: [ctx-tool-tip.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-tool-tip.r)
+
+
+-------------
+## elements of: [ctx-vid-debug.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-vid-debug.r)
+
+-------------
+
+# Styles in: 
+### https://github.com/GiuseppeChillemi/VID-Extension-Kit/tree/master/source/styles
+
 ------------
+
+## elements of: 
+
+
+-------------
+## elements of: 
+
+
+-------------
+## elements of: 
+
+
+-------------
+## elements of: 
+
+
+-------------
+## elements of: 
+
+
+-------------
+## elements of: 
+
+
+-------------
+## elements of: 
+
+
+-------------
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 **## Dialogs:**
