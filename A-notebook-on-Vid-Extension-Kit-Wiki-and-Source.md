@@ -1,6 +1,65 @@
+# Questions & Aswers:
+
+* How is the VIEW tree ?
+* Which basic knowledge you need ?
+* Which is the bigger structure ?
+* Which are the tecniques used ?
+* Why there are 3 or for fixed arguments in certain functions ?
+* Which are all the elements that could be estracted ?
+* How a feel event became an on-* actor ?
+* Which are all the styles ?
+* How to style ad super stile words ?
+* Which is the building and including model ?
+* How header words ?
+* Which are all de context ?
+* How a function is attached to a... (Try to undestand the structure)
+* How are extra DOC stored ?
+* Which are all the objects ? 
+  * Which are the native ones and added ones ?
+* How does Henrik extends the VID/VIEW ? Has some native functions been revrittend and extnded and how ?
+* Which are all original vid functions and extended ?
+* Could we replace the encoded styles and how ? Are they size depened fro the PNG ?
+* Which is the resizing model ? How is it calculated ? Which tecnniques and functions ?
+* Which are the managed events ?
+* Which are all the functions ?
+* Could we divide it per area ?
+* Could we uncomment parts of commented code and have new functions ?
+* Where are the commented parts ?
+* Could we mark the sources ?
+* How do we extract info like in the VEK browser ?
+* Are complex panels being used ?
+* Do stylize works here ?
+* which are all the extended parts ?
+* How is the on-* attached to each face ?
+* How is the function added and extectued ?
+* Why Henrick uses `SET 'funcioname` and `name: func [] format ?`
+* How functions are propagated ? Which is the root one ?
+* How pane and parents works ? And display ?
+
+## Elements list:
+
+* All Areas
+* All functions
+* All Styles
+* All super styles
+* All events
+* All actors
+* All events
+* All patched functions
+* All files
+* All GFX Elements
+* All comound styles
+* All features
+* All requesters
+* All functions per area
+  * all face management
+  * all actors management
+
+
 Todo:
 
-
+- [ ] Make  snapshot of all the panels
+- [ ] Create a public panels/styles repository
 - [x] Extract Basic set-get-reset functions and variants
 - [x] Describe how are they are extended and the contexts found in the source
 - [x] Extract and descrive View, unview, make-windows, etc.
@@ -9,7 +68,7 @@ Todo:
 - [x] Extract Dialogs (Ongoing) (Done)
 - [x] Analyze the on-init-window and make a graph of the dependencies
 - [x] Find a way to extract actors from source and find a way to link them to wiki page, so to keep track to what I have documented
-
+- [X] List VID object and tree
 
 **## Dialogs:**
 
