@@ -1,4 +1,43 @@
-# Questions & Aswers:
+- [Questions & Aswers:](#questions---answers-)
+- [Elements list:](#elements-list-)
+  * [Elements of: [vid.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/vid.r)](#elements-of---vidr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-vidr-)
+  * [Elements of: [face-tree.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/face-tree.r)](#elements-of---face-treer--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-face-treer-)
+  * [elements of: [feel.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/feel.r)](#elements-of---feelr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-feelr-)
+  * [elements of: [extras.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/extras.r)](#elements-of---extrasr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-extrasr-)
+  * [elements of: [windows.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/window.r)](#elements-of---windowsr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-windowr-)
+  * [elements of: [main.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/main.r)](#elements-of---mainr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-mainr-)
+          + [Elements of: system/view/vid](#elements-of--system-view-vid)
+- [Todo:](#Todo-)
+- [Contexts in:](#contexts-in-)
+    + [https://github.com/GiuseppeChillemi/VID-Extension-Kit/tree/master/source/ctx](#https---githubcom-giuseppechillemi-vid-extension-kit-tree-master-source-ctx)
+  * [elements of: [ctx-colors.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-colors.r)](#elements-of---ctx-colorsr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-ctx-ctx-colorsr-)
+  * [elements of: [ctx-content.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-content.r)](#elements-of---ctx-contentr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-ctx-ctx-contentr-)
+  * [elements of: [ctx-dialog.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-dialog.r)](#elements-of---ctx-dialogr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-ctx-ctx-dialogr-)
+  * [elements of: [ctx-draw.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-draw.r)](#elements-of---ctx-drawr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-ctx-ctx-drawr-)
+  * [elements of: [ctx-focus-ring.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-focus-ring.r)](#elements-of---ctx-focus-ringr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-ctx-ctx-focus-ringr-)
+  * [elements of: [ctx-key-nav.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-key-nav.r)](#elements-of---ctx-key-navr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-ctx-ctx-key-navr-)
+  * [elements of: [ctx-menu-face.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-menu-face.r)](#elements-of---ctx-menu-facer--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-ctx-ctx-menu-facer-)
+  * [elements of: [ctx-list.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-list.r)](#elements-of---ctx-listr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-ctx-ctx-listr-)
+  * [elements of: [ctx-resize.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-resize.r)](#elements-of---ctx-resizer--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-ctx-ctx-resizer-)
+  * [elements of: [ctx-sheet.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-sheet.r)](#elements-of---ctx-sheetr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-ctx-ctx-sheetr-)
+  * [elements of: [ctx-skin.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-skin.r)](#elements-of---ctx-skinr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-ctx-ctx-skinr-)
+  * [elements of: [ctx-surface.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-surface.r)](#elements-of---ctx-surfacer--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-ctx-ctx-surfacer-)
+  * [elements of: [ctx-text.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-text.r)](#elements-of---ctx-textr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-ctx-ctx-textr-)
+  * [elements of: [ctx-tool-tip.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-tool-tip.r)](#elements-of---ctx-tool-tipr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-ctx-ctx-tool-tipr-)
+  * [elements of: [ctx-vid-debug.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/ctx/ctx-vid-debug.r)](#elements-of---ctx-vid-debugr--https---githubcom-giuseppechillemi-vid-extension-kit-blob-master-source-ctx-ctx-vid-debugr-)
+- [Styles in:](#styles-in-)
+    + [https://github.com/GiuseppeChillemi/VID-Extension-Kit/tree/master/source/styles](#https---githubcom-giuseppechillemi-vid-extension-kit-tree-master-source-styles)
+  * [elements of:](#elements-of-)
+  * [elements of:](#elements-of--1)
+  * [elements of:](#elements-of--2)
+  * [elements of:](#elements-of--3)
+  * [elements of:](#elements-of--4)
+  * [elements of:](#elements-of--5)
+  * [elements of:](#elements-of--6)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+# Questions & Answers:
 
 * How is the VIEW tree ?
 * Which basic knowledge you need ?
@@ -36,6 +75,7 @@
 * How functions are propagated ? Which is the root one ?
 * How pane and parents works ? And display ?
 * How is the original VID tree compared to the new one ?
+* Which are the incomplete areas and stubs?
 
 ## Elements list:
 
@@ -77,9 +117,11 @@
   * all actors management
 
 
+# Todo:
 
-Todo:
-
+- [ ] Create new more modern style, even weblike
+- [ ] Add the Baby Steps
+- [ ] Add the "Kind of windows"
 - [ ] Make  snapshot of all the panels
 - [ ] Create a public panels/styles repository
 - [x] Extract Basic set-get-reset functions and variants
