@@ -76,3 +76,20 @@ REBOL [
 	Keywords: []
 ]
 ```
+
+## A particular comment
+
+Henrik has defined a function whose name is ``---` and accepts one argument but it does nothing.
+
+```
+---: func [s] []
+```
+
+He uses this function as divider to enter notes in the code and split areas:
+
+```
+--- "REBOL/View: Visual Interface Dialect" 
+```
+
+As you can see the function does absolutly nothing apert getting one argument, which, in effect, is the comment.
+
