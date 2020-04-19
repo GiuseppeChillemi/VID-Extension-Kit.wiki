@@ -2,11 +2,11 @@ VID Extension Kit - Developers Reference
 
 	Author: Henrik Mikael Kristensen
 
-===Introduction
+## Introduction
 
 This document is for those who wish to develop new styles for the VID Extension Kit and also help fixing issues in the source code for the VID Extension Kit
 
-===Building
+## Building
 
 The VID Extension Kit consists of multiple source files that can be combined into one uncompressed file, using the <tt>build.r</tt> file:
 
@@ -22,7 +22,20 @@ TBD:
 ...
 Building and including works..
 ...
+
 ### Building process
+
+Building includes aappinding to a `code` vlock all the following elements:
+
+* Comment "do nothing comment function" `---`
+* All images
+* Base Files
+* Skins stock loading function
+* Styles
+
+And finally writing to disk inserting an header on top of code
+
+#### Building details
 
 Building script [build.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/build/build.r) appends all the interest files in a block defined as (guess!) `code` [here](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/build/build.r#L30). The functions [add-file](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/build/build.r#L32) and [add-binary](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/0d0dfecf94215aa331c36043a1838f97d5d53873/build/build.r#L42) are used to append scripts and binary file 64 bit encoded to the `code` block.
 
@@ -93,21 +106,18 @@ And providing stats
 
 `print ["Wrote" length? mold code "bytes. Done."]`
 
-
-```
-
 `Add-data` accepts a filename as argument
 
 Note: both add-data and add-file ahave `code` hardcoded in the block of the function. It would be useful to have it as a parameter (TBD:)
 
-===Including
+## Including
 
 If you simply want to include the sources as-is in the current work project, use <tt>include.r</tt>:
 
 	>> do %include.r
 	>> _
 
-===Source Overview
+## Source Overview
 
 Here is a descriptive and auto-generated list of each source file:
 
