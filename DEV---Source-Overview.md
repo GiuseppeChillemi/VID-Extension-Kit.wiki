@@ -49,7 +49,7 @@ in
  
 `data: load/header` to load the header as object, so each its words can be referenced. 
 
-`add-file` then appends to `code` the function `---` and the name of the script in`header/tittle` as argument (a string).
+`add-file` then appends to `code` the function `---` and the name of the script defined in `header/tittle` as argument (a string).
 
 ```Rebol
 --- "REBOL/View: Visual Interface Dialect" 
