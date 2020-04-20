@@ -6,7 +6,7 @@ After years of lacking features and steep learning curves, VID has become frustr
 
 The VID Extension Kit was designed right on top of VID, using some of the original sources and then extending them with new styles and functions, while also fixing a few bugs.
 
-...VID with Meaning
+#### VID with Meaning
 
 While this was happening, I realized that it's possible to add new concepts to VID, to move it to a higher level of user interface descriptions. These concepts come from the early design of VID3 for REBOL 3, created by [Gabriele Santilli](https://github.com/giesse), where a style is designed through purpose rather than appearance. Thus a button is not designed to be a polished red gradient with white text, but as an "important button", and important buttons may have the aforementioned appearance. Or they may not, but <b>VID shouldn't care about the appearance of the style, only the purpose of it</b>.
 
