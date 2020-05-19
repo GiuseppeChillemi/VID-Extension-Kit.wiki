@@ -1,6 +1,6 @@
-VID Extension Kit - Panels (unfinished)
+VID Extension Kit - Panels _(unfinished)_
 
-##Introduction
+## Introduction
 
 This document is not yet finished.
 
