@@ -1069,11 +1069,11 @@ When getting and setting data, you most likely want to do it in large chunks, fo
 
 Lists are much more capable and come in several levels of usage. Here is a brief list:
 
-:LIST - Basic vertically iterated face
+* LIST - Basic vertically iterated face
 
-:DATA-LIST - Provides a list with selectable rows, but no scroller
+* DATA-LIST - Provides a list with selectable rows, but no scroller
 
-:PARAMETER-LIST - Two-column list setup, meant for displaying object contents.
+* PARAMETER-LIST - Two-column list setup, meant for displaying object contents.
 
 ### Scrollers
 
@@ -1264,4 +1264,5 @@ Thanks must go to:
 * Carl Sassenrath
 
 For their gracious help and assistance.
+
 
