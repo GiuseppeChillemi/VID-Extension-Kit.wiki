@@ -15,9 +15,37 @@ You can read his original introduction [here:](https://github.com/GiuseppeChille
 
 Vid extension Kit documentation is split into the following sections:
 
-* User documentation
+* [User Documentation](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/User-Documentation)
+  * [ALL Styles](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/ALL-Styles)
+  * [USR Panels](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/USR---Panels)
+  * [USR Lists](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/USR---List)
+  * [USR Menu Face](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/USR---Menu-Face)
+  * [Compound Styles](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/Compound-Styles)
+  * [USR Actors](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/USR---Actors)
+  * [USR Functions Reference](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/USR---Functions-References)
+  * [USER Extra Functions](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/USR---Extra-Functions)
+  * [USR Skin System](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/USR---Skin-System)
 * Developer Documentation
+  * [DEV Internals](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/DEV---Internals-of-Vid-Extension-Kit)
+  * [DEV Styles Documentation](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/DEV---Styles-documentation)
+  * [DEV Actors](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/DEV---Actors)
 * Source Insight
-* Note Section from Giuseppe Chillemi
+  * [DEV Source Structure](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/DEV-Structure)
+  * [DEV Source Overview](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/DEV---Source-Overview)
+  * [DEV Source Coding Style](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/VEK-Source-Coding-Style)
 
-Personal Notes
+* Examples
+  * [Baby Steps](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/Babysteps)
+  * [Opening a Window](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/Opening-a-Window)
+  * [ALL Examples](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/EXP-All-the-Examples)
+  * [USR Dems](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/USR---Demos)
+  * [List Examples](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/EXP-Lists)
+* [Glossary](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/Glossary)
+* [Links](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/Links)
+
+* Personal Notes of Giuseppe Chillemi
+  * [Personal Notebook](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/A-notebook-on-Vid-Extension-Kit-Wiki-and-Source)
+  * [Code Notes](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/Code-Notes)
+
+
+
