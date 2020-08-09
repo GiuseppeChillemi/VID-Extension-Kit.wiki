@@ -49,5 +49,8 @@ Vid extension Kit documentation is split into the following sections:
   * [Personal Notebook](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/A-notebook-on-Vid-Extension-Kit-Wiki-and-Source)
   * [Code Notes](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/Code-Notes)
 
+* News
+  * [Commits in VEK Master Branch](https://github.com/henrikmk/VID-Extension-Kit/commits/master)
+  * [Commits in the local Branch](https://github.com/GiuseppeChillemi/VID-Extension-Kit)
 
 
