@@ -3,7 +3,7 @@
 
 VID-Extension-Kit is the creation of Henrik Mikael Kristensen to extend and improve [VID](http://www.rebol.com/docs/easy-vid.html), the _Video Interface Dialect_ at the core of [Rebol2](http://www.rebol.com/) programming language. VID is used to create a set of graphical object using the Rebol2 [View engine](http://www.rebol.com/docs/view-system.html)
 
-You can read his original introduction [here:](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/Creator-words)
+You can read his original introduction [here:](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/DEV---Design-of-Vid-Extension-Kit)
 
 ### Examples
 
@@ -26,6 +26,7 @@ Vid extension Kit documentation is split into the following sections:
   * [USER Extra Functions](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/USR---Extra-Functions)
   * [USR Skin System](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/USR---Skin-System)
 * Developer Documentation
+  * [Dev Design of VEK](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/DEV---Design-of-Vid-Extension-Kit)
   * [DEV Internals](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/DEV---Internals-of-Vid-Extension-Kit)
   * [DEV Styles Documentation](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/DEV---Styles-documentation)
   * [DEV Actors](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/DEV---Actors)
