@@ -15,7 +15,8 @@ You can read his original introduction [here:](https://github.com/GiuseppeChille
 
 Vid extension Kit documentation is split into the following sections:
 
-* [User Documentation](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/User-Documentation)
+* User Documentation
+  * [Basic Documentation](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/User-Documentation)
   * [ALL Styles](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/ALL-Styles)
   * [USR Panels](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/USR---Panels)
   * [USR Lists](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/USR---List)
