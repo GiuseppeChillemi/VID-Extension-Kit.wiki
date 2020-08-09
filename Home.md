@@ -44,10 +44,15 @@ Vid extension Kit documentation is split into the following sections:
   * [List Examples](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/EXP-Lists)
 * [Glossary](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/Glossary)
 * [Links](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/Links)
+* [BUGS](http://97.107.135.89/bugs/view-tickets.rsp)
 
 * Personal Notes of Giuseppe Chillemi
   * [Personal Notebook](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/A-notebook-on-Vid-Extension-Kit-Wiki-and-Source)
   * [Code Notes](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/Code-Notes)
+
+* Source Download
+  * [ZIP](https://github.com/henrikmk/VID-Extension-Kit/zipball/master)
+  * [TAR](https://github.com/henrikmk/VID-Extension-Kit/tarball/master)
 
 * News
   * [Commits in VEK Master Branch](https://github.com/henrikmk/VID-Extension-Kit/commits/master)
