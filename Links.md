@@ -13,7 +13,7 @@
 * [Vid Extension Kit First Release](http://www.hmkdesign.dk/rebol/vid/docs/vid-extension-kit.html)
 * [Relaunching Announce](http://www.rebolforum.com/index.cgi?f=printtopic&topicnumber=139&archiveflag=archive)
 
-# Other Project of the author
+# Other Projects of the author
 
 * [HTML Dialect](http://hmkdesign.dk/project.rsp?id=html-dialect)
 * [List View Project](http://hmkdesign.dk/project.rsp?id=list-view&page=info)
