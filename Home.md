@@ -45,10 +45,12 @@ The following documents can be considered current:
 
 ### Examples
 
+PUT IMAGES HERE
 
 ### Example code
 
-```Rebol
+```
+PUT SIMPLE EXAMPLE CODE HERE
 ```
 
 Vid extension Kit documentation is split into the following sections:
