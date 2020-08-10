@@ -4,6 +4,7 @@
 [Vid Extensioni KIT](https://github.com/henrikmk/VID-Extension-Kit) (VEK in Short) is the creation of Henrik Mikael Kristensen to extend and improve [VID](http://www.rebol.com/docs/easy-vid.html), the _Video Interface Dialect_ at the core of [Rebol2](http://www.rebol.com/) programming language. VID is used to create a set of graphical object using the Rebol2 [View engine](http://www.rebol.com/docs/view-system.html)
 
 You can read his original introduction [here:](https://github.com/GiuseppeChillemi/VID-Extension-Kit/wiki/DEV---Design-of-Vid-Extension-Kit)
+
 [Here](http://hmkdesign.dk/project.rsp?id=vid-ext-kit&page=info) is the original homepage
 
 # Introduction
