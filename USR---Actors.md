@@ -263,6 +263,30 @@ on-change
 
 on-redraw
 
+SET-FACE-DEFAULT
+
+GET-FACE-DEFAULT
+
+CLEAR-FACE-DEFAULT
+
+GET-FACE-SETUP
+
+ON-CLOSE-WINDOW 
+
+ON-RESIZE-WINDOW 
+
+ON-MOVE-WINDOW 
+ON-INIT-WINDOW
+ON-RESIZE-WINDOW, 
+ON-MAXIMIZE 
+ON-MOVE-WINDOW 
+
+UNSELECT-FACE accessor to unselect rows in tables
+
+GET-SELECT-FACE accessor to retrieve selection indexes from tables
+alter behavior of SELECT-FACE when using MUTEX select mode, so that only one row is selected
+SELECT-FACE now has an INVERT value option
+
 
 Actors are defined here
 [https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/vid.r](https://github.com/GiuseppeChillemi/VID-Extension-Kit/blob/master/source/vid.r)
