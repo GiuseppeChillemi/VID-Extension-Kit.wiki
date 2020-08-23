@@ -119,6 +119,7 @@
 
 # Todo:
 
+- [ ] View the USR Actors and enlist all available functions
 - [ ] Create new more modern style, even weblike
 - [ ] Add the Baby Steps
 - [ ] Add the "Kind of windows"
