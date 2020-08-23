@@ -263,8 +263,6 @@ When a data element (table row, text part, etc.) in the face is highlighted.
 
 ##### on-redraw
 
-##### GET-FACE-SETUP
-
 ##### ON-CLOSE-WINDOW 
 
 ##### ON-RESIZE-WINDOW 
@@ -281,6 +279,8 @@ When a data element (table row, text part, etc.) in the face is highlighted.
 
 
 ## New and undocumented Accessors
+
+##### GET-FACE-SETUP
 
 ##### SET-FACE-DEFAULT
 
