@@ -249,43 +249,51 @@ This actor is called when a `FACE/RATE` event has occurred.
 
 When a data element (table row, text part, etc.) in the face is highlighted.
 
-##### UNDOCUMENTED: TBD:
+### UNDOCUMENTED: TBD:
 
-on-drag
+##### on-drag
 
-on-resize-window
+##### on-resize-window
 
-on-move-window 
+##### on-move-window 
 
-on-close-window
+##### on-close-window
 
-on-change
+##### on-change
 
-on-redraw
+##### on-redraw
 
-SET-FACE-DEFAULT
+##### GET-FACE-SETUP
 
-GET-FACE-DEFAULT
+##### ON-CLOSE-WINDOW 
 
-CLEAR-FACE-DEFAULT
+##### ON-RESIZE-WINDOW 
 
-GET-FACE-SETUP
+##### ON-MOVE-WINDOW 
 
-ON-CLOSE-WINDOW 
+##### ON-INIT-WINDOW
 
-ON-RESIZE-WINDOW 
+##### ON-RESIZE-WINDOW, 
 
-ON-MOVE-WINDOW 
-ON-INIT-WINDOW
-ON-RESIZE-WINDOW, 
-ON-MAXIMIZE 
-ON-MOVE-WINDOW 
+##### ON-MAXIMIZE 
 
-UNSELECT-FACE accessor to unselect rows in tables
+##### ON-MOVE-WINDOW 
 
-GET-SELECT-FACE accessor to retrieve selection indexes from tables
+
+## New and undocumented Accessors
+
+##### SET-FACE-DEFAULT
+
+##### GET-FACE-DEFAULT
+
+##### CLEAR-FACE-DEFAULT
+
+##### UNSELECT-FACE accessor to unselect rows in tables
+
+##### GET-SELECT-FACE accessor to retrieve selection indexes from tables
 alter behavior of SELECT-FACE when using MUTEX select mode, so that only one row is selected
-SELECT-FACE now has an INVERT value option
+
+##### SELECT-FACE now has an INVERT value option
 
 
 Actors are defined here
